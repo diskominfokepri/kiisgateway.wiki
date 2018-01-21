@@ -8,4 +8,15 @@ asn/biodata/seluruhasn?offset=10&limit=5
 ```
 kode tersebut memiliki makna, dapatkan jumlah record sebanyak 5 buah dimulai dari baris ke 10
 ### asn/jumlah
-Service digunakan untuk mengetahui total ASN
+Service digunakan untuk mengetahui total ASN. 
+
+Nilai kembalian dari service ini dalam bentuk JSON seperti berikut ini :
+```
+{
+    "connection": 1,
+    "message": "jumlah asn",
+    "payload": {
+        "jumlah": "22"
+    }
+}
+```
