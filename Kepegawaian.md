@@ -6,4 +6,4 @@ Service digunakan untuk memperoleh seluruh biodata ASN. Bisa difilter dengan men
 ```
 asn/biodata/seluruhasn?offset=10&limit=5
 ```
-kode tersebut memiliki makna, dapat jumlah record sebanyak 5 buah dimulai dari baris ke 10
+kode tersebut memiliki makna, dapatkan jumlah record sebanyak 5 buah dimulai dari baris ke 10
